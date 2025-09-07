@@ -1,4 +1,4 @@
-# Chatbot-for-SQL-databases
+# Intelligent SQL ChatBot
 An SQL Chatbot powered by LLM for generating SQL queries and their graphical analysis using natural language questions.
 
 
